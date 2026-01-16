@@ -1,4 +1,4 @@
-import { AppBar, Toolbar, Typography, Button, Box, Container } from '@mui/material';
+import { AppBar, Toolbar, Button, Box, Container } from '@mui/material';
 import { NavLink } from 'react-router-dom';
 
 const ToolbarApp = () => {
@@ -15,13 +15,6 @@ const ToolbarApp = () => {
         <AppBar position="static" sx={{ mb: 3 }}>
             <Container maxWidth="lg">
                 <Toolbar disableGutters>
-                    <Typography
-                        variant="h6"
-                        component="div"
-                        sx={{ flexGrow: 1, fontWeight: 'bold' }}
-                    >
-                        Static Pages
-                    </Typography>
                     <Box>
                         {navItems.map((item) => (
                             <Button
