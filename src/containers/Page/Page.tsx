@@ -42,7 +42,7 @@ const Page = () => {
     }
 
     if (!pageData) {
-        return <Typography variant="h4">Страница не найдена!</Typography>;
+        return <Typography variant="h4">Page was not found!</Typography>;
     }
 
     return (
